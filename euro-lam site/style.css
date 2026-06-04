@@ -1,0 +1,632 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #1f2f24;
+    background: #f6f1e8;
+    line-height: 1.6;
+}
+
+.header {
+    width: 100%;
+    padding: 8px 5%;
+    background: #102719;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    z-index: 100;
+}
+
+.logo img {
+    width: 140px;
+    height: auto;
+    display: block;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #c98a2c;
+}
+
+.hero {
+    min-height: 100vh;
+
+    background:
+        linear-gradient(rgba(5, 20, 10, 0.45), rgba(5, 20, 10, 0.65)),
+        url("hero.png");
+
+    background-size: cover;
+    background-position: center center;
+    animation: zoomBg 12s ease-in-out infinite alternate;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    padding: 120px 20px 40px;
+
+    color: white;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.hero h1 {
+    font-size: 58px;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+.hero p {
+    font-size: 22px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 32px;
+    background: #c98a2c;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 8px;
+    font-weight: bold;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid #c98a2c;
+}
+
+.section {
+    padding: 80px 10%;
+    text-align: center;
+    background: #ffffff;
+}
+
+.section.light {
+    background: #f6f1e8;
+}
+
+.section h2 {
+    font-size: 36px;
+    color: #15351f;
+    margin-bottom: 25px;
+    position: relative;
+    display: inline-block;
+}
+
+.section p {
+    font-size: 18px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.advantages {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.advantages div {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    font-weight: bold;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+}
+
+.contacts p {
+    margin-bottom: 12px;
+}
+
+footer {
+    background: #102719;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* адаптація для телефону */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+    }
+
+    nav {
+        margin-top: 15px;
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero p {
+        font-size: 20px;
+    }
+
+    .advantages {
+        grid-template-columns: 1fr;
+    }
+}
+.section-intro {
+    max-width: 800px;
+    margin: 0 auto 35px;
+    text-align: center;
+    font-size: 18px;
+    color: #555;
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 18px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+.product-main-img {
+    width: 100%;
+    max-width: 800px;
+    display: block;
+    margin: 30px auto;
+    border-radius: 15px;
+}
+
+.product-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+}
+
+.product-table th,
+.product-table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+}
+
+.product-table th {
+    background: #123524;
+    color: white;
+}
+
+.gallery {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.gallery img {
+    width: 300px;
+    border-radius: 12px;
+}
+.product-page {
+    padding-top: 120px;
+    text-align: left;
+}
+
+.product-page h1,
+.product-page h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.product-page p,
+.product-page ul {
+    max-width: 900px;
+    margin: 20px auto;
+    font-size: 18px;
+}
+
+.product-page ul {
+    padding-left: 40px;
+}
+
+.product-table {
+    max-width: 900px;
+    margin: 30px auto;
+}
+.card {
+    color: #1f2f24;
+    text-decoration: none;
+}
+
+.card h3 {
+    color: #d69a3a;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+@media (max-width: 1000px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
+html {
+    scroll-behavior: smooth;
+}
+
+.product-card,
+.card,
+.product-page img {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover,
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.18);
+}
+
+.product-page img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.btn {
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+}
+
+.to-top {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    background: #d28b22;
+    color: white;
+    padding: 12px 16px;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+    transition: 0.3s;
+}
+
+.to-top:hover {
+    background: #b87316;
+    transform: translateY(-5px);
+}
+section {
+    scroll-margin-top: 130px;
+}
+.export-cards {
+    display: flex;
+    gap: 25px;
+    margin-top: 35px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.export-card {
+    background: #ffffff;
+    width: 280px;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 8px 22px rgba(0,0,0,0.12);
+    transition: 0.3s ease;
+}
+
+.export-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 14px 30px rgba(0,0,0,0.18);
+}
+
+.export-card h3 {
+    color: #0f2f1d;
+    margin-bottom: 12px;
+}
+.advantages-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.advantage-card {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.advantage-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.18);
+}
+
+.advantage-icon {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.advantage-card h3 {
+    color: #123524;
+    margin-bottom: 12px;
+}
+.advantages-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+.hero h1 {
+    animation: floatText 3s ease-in-out infinite;
+}
+
+@keyframes floatText {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+.section {
+    animation: fadeUp 0.8s ease;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+nav a {
+    position: relative;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 2px;
+    background: #d28b22;
+    transition: 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+.btn:hover {
+    box-shadow: 0 0 18px rgba(210, 139, 34, 0.7);
+}
+.hero h1 {
+    animation: floatText 3s ease-in-out infinite;
+    text-shadow: 0 0 10px rgba(255,255,255,0.3);
+}
+
+.hero p {
+    animation: fadeIn 2s ease;
+}
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+@keyframes zoomBg {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.03);
+    }
+}
+.section h2::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -10px;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 3px;
+    background: #c98a2c;
+    border-radius: 3px;
+    animation: lineGrow 3s ease-in-out infinite;
+}
+
+@keyframes lineGrow {
+    0% {
+        width: 60px;
+    }
+
+    50% {
+        width: 120px;
+    }
+
+    100% {
+        width: 60px;
+    }
+}
+.hero {
+    background-attachment: fixed;
+}
+
+.hero-content {
+    animation: heroFade 1.3s ease;
+}
+
+.hero-buttons {
+    margin-top: 30px;
+    display: flex;
+    gap: 18px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: #123524;
+}
+
+@keyframes heroFade {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.product-card {
+    overflow: hidden;
+}
+
+.product-card img {
+    transition: transform 0.5s ease;
+}
+
+.product-card:hover img {
+    transform: scale(1.08);
+}
+
+.product-card:hover h3 {
+    color: #c98a2c;
+}
+.export-card,
+.advantage-card,
+.product-card {
+    background: rgba(255,255,255,0.82);
+    backdrop-filter: blur(10px);
+}
+.export-map {
+    margin-top: 45px;
+    padding: 35px;
+    border-radius: 24px;
+    background: rgba(255,255,255,0.72);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 12px 35px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+.map-box {
+    font-size: 90px;
+    margin: 20px 0;
+    animation: mapFloat 3s ease-in-out infinite;
+}
+
+.countries {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.countries span {
+    background: #123524;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 25px;
+}
+
+@keyframes mapFloat {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+.export-map {
+    margin-top: 50px;
+    text-align: center;
+}
+
+.export-image {
+    width: 100%;
+    max-width: 850px;
+    display: block;
+    margin: 0 auto;
+    border-radius: 22px;
+    box-shadow: 0 14px 35px rgba(0,0,0,0.18);
+    transition: 0.4s ease;
+}
+
+.export-image:hover {
+    transform: scale(1.02);
+}
+
+.export-list {
+    margin-top: 25px;
+    font-size: 24px;
+    font-weight: 600;
+    color: #123524;
+    letter-spacing: 1px;
+}
